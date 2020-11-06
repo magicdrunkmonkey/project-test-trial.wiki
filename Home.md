@@ -2,7 +2,7 @@ Welcome to the project-test-trial wiki!
 
 # Table of Content
 
-- [Roadmap (Milestones)](https://does not exist.com)
+- Roadmap
   - Product linjer
   - LowTech - Persona (Freeware)
     - Package
